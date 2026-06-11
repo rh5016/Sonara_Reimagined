@@ -1,0 +1,485 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A10000000000000000000001 /* SonaraApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000001 /* SonaraApp.swift */; };
+		A10000000000000000000002 /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000002 /* Theme.swift */; };
+		A10000000000000000000003 /* MixingExperience.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000003 /* MixingExperience.swift */; };
+		A10000000000000000000004 /* FrequencyRange.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000004 /* FrequencyRange.swift */; };
+		A10000000000000000000005 /* ExerciseType.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000005 /* ExerciseType.swift */; };
+		A10000000000000000000006 /* EQProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000006 /* EQProfile.swift */; };
+		A10000000000000000000007 /* Lesson.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000007 /* Lesson.swift */; };
+		A10000000000000000000008 /* UserProgress.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000008 /* UserProgress.swift */; };
+		A10000000000000000000009 /* MockLessonData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000009 /* MockLessonData.swift */; };
+		A1000000000000000000000A /* ProgressStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000A /* ProgressStore.swift */; };
+		A1000000000000000000000B /* AudioService.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000B /* AudioService.swift */; };
+		A1000000000000000000000C /* AppViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000C /* AppViewModel.swift */; };
+		A1000000000000000000000D /* OnboardingViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000D /* OnboardingViewModel.swift */; };
+		A1000000000000000000000E /* HomeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000E /* HomeViewModel.swift */; };
+		A1000000000000000000000F /* LessonViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000000F /* LessonViewModel.swift */; };
+		A10000000000000000000010 /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000010 /* ProfileViewModel.swift */; };
+		A10000000000000000000011 /* SonaraButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000011 /* SonaraButton.swift */; };
+		A10000000000000000000012 /* StatCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000012 /* StatCard.swift */; };
+		A10000000000000000000013 /* ProgressBar.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000013 /* ProgressBar.swift */; };
+		A10000000000000000000014 /* SelectionCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000014 /* SelectionCard.swift */; };
+		A10000000000000000000015 /* AudioPlayButton.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000015 /* AudioPlayButton.swift */; };
+		A10000000000000000000016 /* LessonRoadmapCard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000016 /* LessonRoadmapCard.swift */; };
+		A10000000000000000000017 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000017 /* OnboardingView.swift */; };
+		A10000000000000000000018 /* HomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000018 /* HomeView.swift */; };
+		A10000000000000000000019 /* LessonView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000019 /* LessonView.swift */; };
+		A1000000000000000000001A /* ExerciseView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001A /* ExerciseView.swift */; };
+		A1000000000000000000001B /* FeedbackView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001B /* FeedbackView.swift */; };
+		A1000000000000000000001C /* LessonCompleteView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001C /* LessonCompleteView.swift */; };
+		A1000000000000000000001D /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001D /* ProfileView.swift */; };
+		A1000000000000000000001E /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001E /* MainTabView.swift */; };
+		A1000000000000000000001F /* RootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A2000000000000000000001F /* RootView.swift */; };
+		A10000000000000000000020 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20000000000000000000020 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A20000000000000000000001 /* SonaraApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonaraApp.swift; sourceTree = "<group>"; };
+		A20000000000000000000002 /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		A20000000000000000000003 /* MixingExperience.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MixingExperience.swift; sourceTree = "<group>"; };
+		A20000000000000000000004 /* FrequencyRange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FrequencyRange.swift; sourceTree = "<group>"; };
+		A20000000000000000000005 /* ExerciseType.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseType.swift; sourceTree = "<group>"; };
+		A20000000000000000000006 /* EQProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EQProfile.swift; sourceTree = "<group>"; };
+		A20000000000000000000007 /* Lesson.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Lesson.swift; sourceTree = "<group>"; };
+		A20000000000000000000008 /* UserProgress.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = UserProgress.swift; sourceTree = "<group>"; };
+		A20000000000000000000009 /* MockLessonData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockLessonData.swift; sourceTree = "<group>"; };
+		A2000000000000000000000A /* ProgressStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressStore.swift; sourceTree = "<group>"; };
+		A2000000000000000000000B /* AudioService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioService.swift; sourceTree = "<group>"; };
+		A2000000000000000000000C /* AppViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppViewModel.swift; sourceTree = "<group>"; };
+		A2000000000000000000000D /* OnboardingViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingViewModel.swift; sourceTree = "<group>"; };
+		A2000000000000000000000E /* HomeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeViewModel.swift; sourceTree = "<group>"; };
+		A2000000000000000000000F /* LessonViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000010 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		A20000000000000000000011 /* SonaraButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SonaraButton.swift; sourceTree = "<group>"; };
+		A20000000000000000000012 /* StatCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = StatCard.swift; sourceTree = "<group>"; };
+		A20000000000000000000013 /* ProgressBar.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressBar.swift; sourceTree = "<group>"; };
+		A20000000000000000000014 /* SelectionCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SelectionCard.swift; sourceTree = "<group>"; };
+		A20000000000000000000015 /* AudioPlayButton.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioPlayButton.swift; sourceTree = "<group>"; };
+		A20000000000000000000016 /* LessonRoadmapCard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonRoadmapCard.swift; sourceTree = "<group>"; };
+		A20000000000000000000017 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
+		A20000000000000000000018 /* HomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HomeView.swift; sourceTree = "<group>"; };
+		A20000000000000000000019 /* LessonView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001A /* ExerciseView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ExerciseView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001B /* FeedbackView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FeedbackView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001C /* LessonCompleteView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LessonCompleteView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001D /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001E /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		A2000000000000000000001F /* RootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootView.swift; sourceTree = "<group>"; };
+		A20000000000000000000020 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		A20000000000000000000021 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A30000000000000000000001 /* Sonara.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Sonara.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A40000000000000000000001 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A50000000000000000000001 = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000002 /* Sonara */,
+				A50000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A50000000000000000000002 /* Sonara */ = {
+			isa = PBXGroup;
+			children = (
+				A50000000000000000000004 /* App */,
+				A50000000000000000000005 /* Design */,
+				A50000000000000000000006 /* Models */,
+				A50000000000000000000007 /* Data */,
+				A50000000000000000000008 /* Services */,
+				A50000000000000000000009 /* ViewModels */,
+				A5000000000000000000000A /* Views */,
+				A5000000000000000000000B /* Resources */,
+				A20000000000000000000021 /* Info.plist */,
+			);
+			path = Sonara;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A30000000000000000000001 /* Sonara.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000004 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000001 /* SonaraApp.swift */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000005 /* Design */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000002 /* Theme.swift */,
+			);
+			path = Design;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000006 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000003 /* MixingExperience.swift */,
+				A20000000000000000000004 /* FrequencyRange.swift */,
+				A20000000000000000000005 /* ExerciseType.swift */,
+				A20000000000000000000006 /* EQProfile.swift */,
+				A20000000000000000000007 /* Lesson.swift */,
+				A20000000000000000000008 /* UserProgress.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000007 /* Data */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000009 /* MockLessonData.swift */,
+			);
+			path = Data;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000008 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000A /* ProgressStore.swift */,
+				A2000000000000000000000B /* AudioService.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000009 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000000C /* AppViewModel.swift */,
+				A2000000000000000000000D /* OnboardingViewModel.swift */,
+				A2000000000000000000000E /* HomeViewModel.swift */,
+				A2000000000000000000000F /* LessonViewModel.swift */,
+				A20000000000000000000010 /* ProfileViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000A /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				A5000000000000000000000C /* Components */,
+				A5000000000000000000000D /* Onboarding */,
+				A5000000000000000000000E /* Home */,
+				A5000000000000000000000F /* Lesson */,
+				A50000000000000000000010 /* Profile */,
+				A2000000000000000000001E /* MainTabView.swift */,
+				A2000000000000000000001F /* RootView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000B /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000020 /* Assets.xcassets */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000C /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000011 /* SonaraButton.swift */,
+				A20000000000000000000012 /* StatCard.swift */,
+				A20000000000000000000013 /* ProgressBar.swift */,
+				A20000000000000000000014 /* SelectionCard.swift */,
+				A20000000000000000000015 /* AudioPlayButton.swift */,
+				A20000000000000000000016 /* LessonRoadmapCard.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000D /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000017 /* OnboardingView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000E /* Home */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000018 /* HomeView.swift */,
+			);
+			path = Home;
+			sourceTree = "<group>";
+		};
+		A5000000000000000000000F /* Lesson */ = {
+			isa = PBXGroup;
+			children = (
+				A20000000000000000000019 /* LessonView.swift */,
+				A2000000000000000000001A /* ExerciseView.swift */,
+				A2000000000000000000001B /* FeedbackView.swift */,
+				A2000000000000000000001C /* LessonCompleteView.swift */,
+			);
+			path = Lesson;
+			sourceTree = "<group>";
+		};
+		A50000000000000000000010 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				A2000000000000000000001D /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A60000000000000000000001 /* Sonara */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A80000000000000000000003 /* Build configuration list for PBXNativeTarget "Sonara" */;
+			buildPhases = (
+				A60000000000000000000002 /* Sources */,
+				A40000000000000000000001 /* Frameworks */,
+				A60000000000000000000003 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = Sonara;
+			productName = Sonara;
+			productReference = A30000000000000000000001 /* Sonara.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A70000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					A60000000000000000000001 = {
+						CreatedOnToolsVersion = 15.0;
+					};
+				};
+			};
+			buildConfigurationList = A80000000000000000000001 /* Build configuration list for PBXProject "Sonara" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A50000000000000000000001;
+			productRefGroup = A50000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A60000000000000000000001 /* Sonara */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A60000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000020 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A60000000000000000000002 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A10000000000000000000001 /* SonaraApp.swift in Sources */,
+				A10000000000000000000002 /* Theme.swift in Sources */,
+				A10000000000000000000003 /* MixingExperience.swift in Sources */,
+				A10000000000000000000004 /* FrequencyRange.swift in Sources */,
+				A10000000000000000000005 /* ExerciseType.swift in Sources */,
+				A10000000000000000000006 /* EQProfile.swift in Sources */,
+				A10000000000000000000007 /* Lesson.swift in Sources */,
+				A10000000000000000000008 /* UserProgress.swift in Sources */,
+				A10000000000000000000009 /* MockLessonData.swift in Sources */,
+				A1000000000000000000000A /* ProgressStore.swift in Sources */,
+				A1000000000000000000000B /* AudioService.swift in Sources */,
+				A1000000000000000000000C /* AppViewModel.swift in Sources */,
+				A1000000000000000000000D /* OnboardingViewModel.swift in Sources */,
+				A1000000000000000000000E /* HomeViewModel.swift in Sources */,
+				A1000000000000000000000F /* LessonViewModel.swift in Sources */,
+				A10000000000000000000010 /* ProfileViewModel.swift in Sources */,
+				A10000000000000000000011 /* SonaraButton.swift in Sources */,
+				A10000000000000000000012 /* StatCard.swift in Sources */,
+				A10000000000000000000013 /* ProgressBar.swift in Sources */,
+				A10000000000000000000014 /* SelectionCard.swift in Sources */,
+				A10000000000000000000015 /* AudioPlayButton.swift in Sources */,
+				A10000000000000000000016 /* LessonRoadmapCard.swift in Sources */,
+				A10000000000000000000017 /* OnboardingView.swift in Sources */,
+				A10000000000000000000018 /* HomeView.swift in Sources */,
+				A10000000000000000000019 /* LessonView.swift in Sources */,
+				A1000000000000000000001A /* ExerciseView.swift in Sources */,
+				A1000000000000000000001B /* FeedbackView.swift in Sources */,
+				A1000000000000000000001C /* LessonCompleteView.swift in Sources */,
+				A1000000000000000000001D /* ProfileView.swift in Sources */,
+				A1000000000000000000001E /* MainTabView.swift in Sources */,
+				A1000000000000000000001F /* RootView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A90000000000000000000001 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		A90000000000000000000002 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A90000000000000000000003 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sonara/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonara.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A90000000000000000000004 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Sonara/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.sonara.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A80000000000000000000001 /* Build configuration list for PBXProject "Sonara" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90000000000000000000001 /* Debug */,
+				A90000000000000000000002 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A80000000000000000000003 /* Build configuration list for PBXNativeTarget "Sonara" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A90000000000000000000003 /* Debug */,
+				A90000000000000000000004 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = A70000000000000000000001 /* Project object */;
+}
